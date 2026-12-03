@@ -85,6 +85,37 @@ export const publications = [
     award: 'Best Student Award',
   },
   {
+    year: 2026,
+    type: 'Oral Presentation',
+    title:
+      '시각 정보와 Mamba 기반 시계열 학습을 활용한 저가 로봇 그리퍼의 적응형 악력 제어',
+    authors: 'Yeongseok Ko, Hyojung Ahn',
+    venue: '2026 한국산업정보학회 추계학술대회 (창립 30주년 기념), Jeju, South Korea',
+  },
+  {
+    year: 2026,
+    type: 'Oral Presentation',
+    title: '원격탐사 영상의 회전 객체 검출을 위한 등변 정밀화 구조의 효과 검증',
+    authors: 'Jimin Kim, Hyojung Ahn',
+    venue: '2026 한국산업정보학회 추계학술대회 (창립 30주년 기념), Jeju, South Korea',
+    award: 'Excellence Paper Award',
+  },
+  {
+    year: 2026,
+    type: 'Oral Presentation',
+    title: '이중 시점 위성 영상 기반 자연 재해 건물 피해 평가에 관한 연구',
+    authors: 'Jiwon Han, Hyojung Ahn',
+    venue: '2026 한국산업정보학회 추계학술대회 (창립 30주년 기념), Jeju, South Korea',
+  },
+  {
+    year: 2026,
+    type: 'Poster Presentation',
+    title:
+      'UAV 고장 예측 및 이상 탐지에서 시간적 평가 조건에 따른 경보 성능 분석',
+    authors: 'Dayeon Kang, Hyojung Ahn',
+    venue: '2026 한국산업정보학회 추계학술대회 (창립 30주년 기념), Jeju, South Korea',
+  },
+  {
     year: 2025,
     type: 'Journal',
     title:

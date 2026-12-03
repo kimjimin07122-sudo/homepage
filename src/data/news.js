@@ -19,6 +19,15 @@ export const newsTagLabels = {
 // 본문은 보도자료 원문(국문)이라 번역 없이 그대로 싣는다 (다른 언어에서도 동일하게 노출).
 export const articles = [
   {
+    date: '2026-12-02',
+    tag: '수상',
+    title: {
+      ko: '위성영상 속 물체 찾는 AI… 제주대 3학년 우수논문상',
+      en: 'AI That Finds Objects in Satellite Imagery… Jeju National University 3rd-Year Student Wins Excellence Paper Award',
+    },
+    link: 'https://www.fnnews.com/news/202612021455176136',
+  },
+  {
     date: '2026-11-05',
     tag: '수상',
     title: {
