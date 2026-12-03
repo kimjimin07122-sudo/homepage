@@ -111,7 +111,7 @@ export const publications = [
     year: 2026,
     type: 'Conference',
     title:
-      'UAV 고장 예측 및 이상 탐지에서 시간적 평가 조건에 따른 경보 성능 분석',
+      'UAV 고장 예측 및 이상 탐지에서 시간적 평가 조건에 따른 경보 성능 분석 (Poster)',
     authors: 'Dayeon Kang, Hyojung Ahn',
     venue: '2026 한국산업정보학회 추계학술대회 (창립 30주년 기념), Jeju, South Korea',
   },
