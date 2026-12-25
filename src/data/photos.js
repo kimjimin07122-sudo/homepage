@@ -8,8 +8,14 @@
 import openmember from './openmember.jpg'
 import sportsCompetition from './sports_competition.jpg'
 import aiMemoryDollAward from './ai-memory-doll-award.jpg'
+import kiisAwardCeremony from './kiis-award-ceremony.jpg'
 
 export const photos = [
+  {
+    src: kiisAwardCeremony,
+    date: `김지민 학생, 한국산업정보학회 추계학술대회 우수논문상 수상
+2026.11.26 – 28`,
+  },
   {
     src: aiMemoryDollAward,
     date: `AI 기억인형 ‘모리’ 개발팀, 과기정통부 장관상 수상

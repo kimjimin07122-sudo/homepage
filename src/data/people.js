@@ -54,6 +54,7 @@ export const professor = {
   // 주요 경력
   career: [
     { period: { ko: '2025.09 – 현재', en: '2025.09 – Present' }, org: { ko: '제주대학교 인공지능학과 조교수', en: 'Assistant Professor, Dept. of AI, Jeju National University' } },
+    { period: { ko: '2026.10', en: '2026.10' }, org: { ko: '2026년 엘스비어(Elsevier)·스탠퍼드대 발표 전 세계 상위 2% 연구자(World\'s Top 2% Scientists) 선정', en: 'Named Among World\'s Top 2% Scientists (Elsevier & Stanford University, 2026)' } },
     { period: { ko: '2010.12 – 2025.08', en: '2010.12 – 2025.08' }, org: { ko: '한국항공우주연구원 책임연구원', en: 'Principal Researcher, Korea Aerospace Research Institute (KARI)' } },
     { period: { ko: '2021.09 – 2025.08', en: '2021.09 – 2025.08' }, org: { ko: '과학기술연합대학원대학교(UST) 인공지능전공 부교수', en: 'Associate Professor, AI Major, University of Science & Technology (UST)' } },
     { period: { ko: '2008.01 – 2010.11', en: '2008.01 – 2010.11' }, org: { ko: '대한항공 항공우주사업본부', en: 'Aerospace Division, Korean Air' } },

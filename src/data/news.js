@@ -43,8 +43,8 @@ export const articles = [
     date: '2026-10-22',
     tag: '소식',
     title: {
-      ko: '인공지능학과 안효정 교수, “전세계 상위 2% 연구자(World’s Top 2% Scientists) 선정”',
-      en: 'Prof. Hyojung Ahn, Dept. of AI, Named Among World’s Top 2% Scientists',
+      ko: '안효정 교수, “2026년 엘스비어(Elsevier)·스탠퍼드대 발표 전 세계 상위 2% 연구자(World’s Top 2% Scientists)” 선정',
+      en: 'Prof. Hyojung Ahn Named Among World’s Top 2% Scientists (Elsevier & Stanford University, 2026)',
     },
     link: 'https://www.newsjeju.net/news/articleView.html?idxno=427313',
   },
