@@ -2341,6 +2341,12 @@ html[lang='en'] .page-header--article .page-header__title {
   font-weight: 500;
 }
 
+.timeline__note {
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+
 /* 수상 경력 */
 .award-list {
   list-style: none;

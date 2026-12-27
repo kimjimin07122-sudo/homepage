@@ -81,6 +81,7 @@ export default function Professor() {
                   <li key={c.org.en}>
                     <span className="timeline__period">{t(c.period)}</span>
                     <span className="timeline__text">{t(c.org)}</span>
+                    {c.note && <span className="timeline__note">{t(c.note)}</span>}
                   </li>
                 ))}
               </ul>
